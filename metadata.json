@@ -1,0 +1,6 @@
+{
+  "name": "Paikara SPD 20X Pro",
+  "description": "Offline electronic percussion Octapad with 8 multi-touch drum pads, 800 editable patches, built-in synthesized drum and percussion sounds, WAV/MP3 sample import, and metronome.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

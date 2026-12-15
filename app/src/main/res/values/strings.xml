@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Paikara SPD 20X Pro</string>
+    <string name="brand_title">PAIKARA</string>
+    <string name="model_title">SPD 20X PRO</string>
+    <string name="model_subtitle">OCTAPAD PERCUSSION ENGINE</string>
+    <string name="patch_prev_desc">Previous Patch</string>
+    <string name="patch_next_desc">Next Patch</string>
+    <string name="patches_button">PATCHES</string>
+    <string name="edit_button">EDIT</string>
+    <string name="write_button">WRITE</string>
+    <string name="import_button">IMPORT</string>
+    <string name="stop_all_button">STOP</string>
+    <string name="metro_button">CLICK</string>
+    <string name="tap_tempo_button">TAP</string>
+    <string name="master_volume_label">MASTER</string>
+    <string name="bpm_label">BPM</string>
+    <string name="modified_badge">MOD</string>
+    <string name="pad_inspector_title">PAD INSPECTOR</string>
+    <string name="sound_library_title">SOUND LIBRARY</string>
+    <string name="patch_browser_title">800 PATCHES BANK</string>
+    <string name="save_patch_title">WRITE / SAVE PATCH</string>
+</resources>
